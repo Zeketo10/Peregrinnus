@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AgregarProductoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AgregarProveedorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="HISTORIALview.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="LoadingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PRODUCTOSview.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="PROVEEDORESview.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="STOCKProductosView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="STOCKview.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="PEDIDOSview.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

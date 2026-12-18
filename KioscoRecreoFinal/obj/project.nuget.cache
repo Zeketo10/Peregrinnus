@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "awoGdJJZIBE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\NOSOTROS\\source\\repos\\Nuevo\\KioscoRecreoFinal\\KioscoRecreoFinal.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\NOSOTROS\\.nuget\\packages\\bouncycastle.cryptography\\2.3.1\\bouncycastle.cryptography.2.3.1.nupkg.sha512",
+    "C:\\Users\\NOSOTROS\\.nuget\\packages\\google.protobuf\\3.26.1\\google.protobuf.3.26.1.nupkg.sha512",
+    "C:\\Users\\NOSOTROS\\.nuget\\packages\\k4os.compression.lz4\\1.3.8\\k4os.compression.lz4.1.3.8.nupkg.sha512",
+    "C:\\Users\\NOSOTROS\\.nuget\\packages\\k4os.compression.lz4.streams\\1.3.8\\k4os.compression.lz4.streams.1.3.8.nupkg.sha512",
+    "C:\\Users\\NOSOTROS\\.nuget\\packages\\k4os.hash.xxhash\\1.0.8\\k4os.hash.xxhash.1.0.8.nupkg.sha512",
+    "C:\\Users\\NOSOTROS\\.nuget\\packages\\mysql.data\\9.1.0\\mysql.data.9.1.0.nupkg.sha512",
+    "C:\\Users\\NOSOTROS\\.nuget\\packages\\zstdsharp.port\\0.8.0\\zstdsharp.port.0.8.0.nupkg.sha512"
+  ],
+  "logs": []
+}
